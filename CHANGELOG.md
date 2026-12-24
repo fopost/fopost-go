@@ -4,6 +4,8 @@ All notable changes to this module are documented here. Releases are tags on `ma
 
 ## Unreleased
 
+## 0.5.0 - 2026-12-25
+
 - `PlatformLinkedInPage` constant.
 - `Designs` service: `List`, `Create`, `Get`, `Update`, `Delete`, `ListVersions`, `RestoreVersion`, `Duplicate`, `Export`, `Bulk`, `Posts`, `TextToSlides` and `FromPost` (`/designs`, needs `posts`; `TextToSlides` also needs `ai`), with `Design`, `DesignDocument`, `DesignVersion`, `DesignUpdate`, `DesignExport`, `DesignPost`, `SlidesOutline` and the `DesignKind*`, `DesignExport*` and `DesignFromPost*` constants. `Update` and `RestoreVersion` return the version saved beside the design.
 - `Fonts` service: `List` reads the font library and a workspace's uploads, `Upload` sends one font file as a multipart form, `Delete` removes an upload (`/fonts`, needs `posts`).
