@@ -61,6 +61,12 @@ func TestWhatsAppSandboxSessionCarriesOnlyTheLastFourDigits(t *testing.T) {
 	}
 }
 
+func TestLinkedInPageIsAPlatformConstant(t *testing.T) {
+	if PlatformLinkedInPage != "linkedin-page" {
+		t.Fatalf("PlatformLinkedInPage = %q", PlatformLinkedInPage)
+	}
+}
+
 func TestWhatsAppIsAPlatformConstant(t *testing.T) {
 	if PlatformWhatsApp != "whatsapp" {
 		t.Fatalf("PlatformWhatsApp = %q", PlatformWhatsApp)

@@ -183,6 +183,7 @@ const (
 	PlatformInstagramBusiness = "instagram-business"
 	PlatformFacebook          = "facebook"
 	PlatformLinkedIn          = "linkedin"
+	PlatformLinkedInPage      = "linkedin-page"
 	PlatformTikTok            = "tiktok"
 	PlatformYouTube           = "youtube"
 	PlatformBluesky           = "bluesky"
